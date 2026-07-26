@@ -1,0 +1,2637 @@
+[
+  {
+    "id": "W2149988893",
+    "title": "Psychology of Habit",
+    "authors": [
+      "Wendy Wood",
+      "Dennis R\u00fcnger"
+    ],
+    "year": 2015,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-122414-033417",
+    "citation_count": 1419,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3100366369",
+    "title": "An Introduction to Deep Reinforcement Learning",
+    "authors": [
+      "Vincent Fran\u00e7ois-Lavet",
+      "Peter Henderson",
+      "Riashat Islam",
+      "Marc G. Bellemare",
+      "Jo\u00eblle Pineau"
+    ],
+    "year": 2018,
+    "journal": "Foundations and Trends\u00ae in Machine Learning",
+    "doi_or_url": "https://doi.org/10.1561/2200000071",
+    "citation_count": 1269,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2552810632",
+    "title": "Active Inference: A Process Theory",
+    "authors": [
+      "Karl Friston",
+      "Thomas H. B. FitzGerald",
+      "Francesco Rigoli",
+      "Philipp Schwartenbeck",
+      "Giovanni Pezzulo"
+    ],
+    "year": 2016,
+    "journal": "Neural Computation",
+    "doi_or_url": "https://doi.org/10.1162/neco_a_00912",
+    "citation_count": 1199,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2056061278",
+    "title": "Goal-directed and habitual control in the basal ganglia: implications for Parkinson's disease",
+    "authors": [
+      "Peter Redgrave",
+      "Manuel Rodr\u0131\u0301guez",
+      "Yoland Smith",
+      "Mar\u00eda Rodr\u00edguez\u2010Oroz",
+      "St\u00e9phane Leh\u00e9ricy",
+      "Hagai Bergman",
+      "Yves Agid",
+      "Mahlon R. DeLong",
+      "Jos\u00e9 \u00c1. Obeso"
+    ],
+    "year": 2010,
+    "journal": "Nature reviews. Neuroscience",
+    "doi_or_url": "https://doi.org/10.1038/nrn2915",
+    "citation_count": 1159,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1988699227",
+    "title": "Goals and Habits in the Brain",
+    "authors": [
+      "Raymond J. Dolan",
+      "Peter Dayan"
+    ],
+    "year": 2013,
+    "journal": "Neuron",
+    "doi_or_url": "https://doi.org/10.1016/j.neuron.2013.09.007",
+    "citation_count": 1030,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4245880239",
+    "title": "Computational psychiatry",
+    "authors": [
+      "P. Read Montague",
+      "Raymond J. Dolan",
+      "Karl Friston",
+      "Peter Dayan"
+    ],
+    "year": 2011,
+    "journal": "Trends in Cognitive Sciences",
+    "doi_or_url": "https://doi.org/10.1016/j.tics.2011.11.018",
+    "citation_count": 844,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2171056452",
+    "title": "A Bayesian foundation for individual learning under uncertainty",
+    "authors": [
+      "Christoph Mathys"
+    ],
+    "year": 2011,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2011.00039",
+    "citation_count": 716,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2463330366",
+    "title": "Active inference and learning",
+    "authors": [
+      "Karl Friston",
+      "Thomas H. B. FitzGerald",
+      "Francesco Rigoli",
+      "Philipp Schwartenbeck",
+      "John P. O\u2019Doherty",
+      "Giovanni Pezzulo"
+    ],
+    "year": 2016,
+    "journal": "Neuroscience & Biobehavioral Reviews",
+    "doi_or_url": "https://doi.org/10.1016/j.neubiorev.2016.06.022",
+    "citation_count": 703,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3185585276",
+    "title": "Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems",
+    "authors": [
+      "Jared Willard",
+      "Xiaowei Jia",
+      "Shaoming Xu",
+      "Michael Steinbach",
+      "Vipin Kumar"
+    ],
+    "year": 2022,
+    "journal": "ACM Computing Surveys",
+    "doi_or_url": "https://doi.org/10.1145/3514228",
+    "citation_count": 678,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2039051284",
+    "title": "Disorders of compulsivity: a common bias towards learning habits",
+    "authors": [
+      "Valerie Voon",
+      "Katherine Derbyshire",
+      "Christian R\u00fcck",
+      "Mairi Irvine",
+      "Yulia Worbe",
+      "Jesper Enander",
+      "L R N Schreiber",
+      "Claire M. Gillan",
+      "Naomi Fineberg",
+      "Barbara J. Sahakian",
+      "Trevor W. Robbins",
+      "Neil A. Harrison"
+    ],
+    "year": 2014,
+    "journal": "Molecular Psychiatry",
+    "doi_or_url": "https://doi.org/10.1038/mp.2014.44",
+    "citation_count": 671,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2016649766",
+    "title": "Cognitive effort: A neuroeconomic approach",
+    "authors": [
+      "Andrew Westbrook",
+      "Todd S. Braver"
+    ],
+    "year": 2015,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-015-0334-y",
+    "citation_count": 623,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2037917209",
+    "title": "Decision theory, reinforcement learning, and the brain",
+    "authors": [
+      "Peter Dayan",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2008,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/cabn.8.4.429",
+    "citation_count": 613,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2019377098",
+    "title": "Exploration versus exploitation in space, mind, and society",
+    "authors": [
+      "Thomas T. Hills",
+      "Peter M. Todd",
+      "David Lazer",
+      "A. David Redish",
+      "Iain D. Couzin"
+    ],
+    "year": 2014,
+    "journal": "Trends in Cognitive Sciences",
+    "doi_or_url": "https://doi.org/10.1016/j.tics.2014.10.004",
+    "citation_count": 586,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2613867659",
+    "title": "The Role of Variability in Motor Learning",
+    "authors": [
+      "Ashesh K. Dhawale",
+      "Maurice A. Smith",
+      "Bence P. \u00d6lveczky"
+    ],
+    "year": 2017,
+    "journal": "Annual Review of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1146/annurev-neuro-072116-031548",
+    "citation_count": 555,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2070871741",
+    "title": "Working-memory capacity protects model-based learning from stress",
+    "authors": [
+      "A. Ross Otto",
+      "Candace M. Raio",
+      "Alice Chiang",
+      "Elizabeth A. Phelps",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2013,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi_or_url": "https://doi.org/10.1073/pnas.1312011110",
+    "citation_count": 524,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2041639631",
+    "title": "The Role of the Ventromedial Prefrontal Cortex in Abstract State-Based Inference during Decision Making in Humans",
+    "authors": [
+      "Alan N. Hampton",
+      "Peter Bossaerts",
+      "John P. O\u2019Doherty"
+    ],
+    "year": 2006,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1010-06.2006",
+    "citation_count": 520,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2052398297",
+    "title": "Uncertainty in perception and the Hierarchical Gaussian Filter",
+    "authors": [
+      "Christoph Mathys",
+      "Ekaterina I. Lomakina",
+      "Jean Daunizeau",
+      "Sandra Iglesias",
+      "Kay H. Brodersen",
+      "Karl Friston",
+      "Klaas \u0395. Stephan"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2014.00825",
+    "citation_count": 518,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3038822267",
+    "title": "Model-based Reinforcement Learning: A Survey",
+    "authors": [
+      "Thomas M. Moerland",
+      "Joost Broekens",
+      "Aske Plaat",
+      "Catholijn M. Jonker"
+    ],
+    "year": 2023,
+    "journal": "Foundations and Trends\u00ae in Machine Learning",
+    "doi_or_url": "https://doi.org/10.1561/2200000086",
+    "citation_count": 495,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2059569317",
+    "title": "Bonsai Trees in Your Head: How the Pavlovian System Sculpts Goal-Directed Choices by Pruning Decision Trees",
+    "authors": [
+      "Quentin J. M. Huys",
+      "Neir Eshel",
+      "Elizabeth O\u2019Nions",
+      "Luke Sheridan",
+      "Peter Dayan",
+      "Jonathan P. Roiser"
+    ],
+    "year": 2012,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1002410",
+    "citation_count": 477,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2121926054",
+    "title": "Mechanisms of neurodegeneration in Huntington\u2019s disease",
+    "authors": [
+      "Joana Gil\u2010Mohapel",
+      "A. Cristina Rego"
+    ],
+    "year": 2008,
+    "journal": "European Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1111/j.1460-9568.2008.06310.x",
+    "citation_count": 470,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2504468643",
+    "title": "Inflammation Effects on Motivation and Motor Activity: Role of Dopamine",
+    "authors": [
+      "Jennifer C. Felger",
+      "Michael T. Treadway"
+    ],
+    "year": 2016,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/npp.2016.143",
+    "citation_count": 437,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2261666310",
+    "title": "Consensus Paper: Towards a Systems-Level View of Cerebellar Function: the Interplay Between Cerebellum, Basal Ganglia, and Cortex",
+    "authors": [
+      "Daniele Caligiore",
+      "Giovanni Pezzulo",
+      "Gianluca Baldassarre",
+      "Andreea C. Bostan",
+      "Peter L. Strick",
+      "Kenji Doya",
+      "Rick C. Helmich",
+      "Michiel F. Dirkx",
+      "J Houk",
+      "Henrik J\u00f6rntell",
+      "\u00c1ngel Lago-Rodr\u00edguez",
+      "Joseph M. Galea"
+    ],
+    "year": 2016,
+    "journal": "The Cerebellum",
+    "doi_or_url": "https://doi.org/10.1007/s12311-016-0763-3",
+    "citation_count": 433,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2163456594",
+    "title": "Dissociable effects of surprise and model update in parietal and anterior cingulate cortex",
+    "authors": [
+      "Jill X. O\u2019Reilly",
+      "Urs Sch\u00fcffelgen",
+      "Steven F. Cuell",
+      "Timothy E.J. Behrens",
+      "Rogier B. Mars",
+      "Matthew F. S. Rushworth"
+    ],
+    "year": 2013,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi_or_url": "https://doi.org/10.1073/pnas.1305373110",
+    "citation_count": 424,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2114586089",
+    "title": "Reward\u2010guided learning beyond dopamine in the nucleus accumbens: the integrative functions of cortico\u2010basal ganglia networks",
+    "authors": [
+      "Henry H. Yin",
+      "Sean B. Ostlund",
+      "Bernard W. Balleine"
+    ],
+    "year": 2008,
+    "journal": "European Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1111/j.1460-9568.2008.06422.x",
+    "citation_count": 422,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1581202840",
+    "title": "Reinforcement Learning in Multidimensional Environments Relies on Attention Mechanisms",
+    "authors": [
+      "Yael Niv",
+      "Reka Daniel",
+      "Andra Geana",
+      "Samuel J. Gershman",
+      "Yuan Chang Leong",
+      "Angela Radulescu",
+      "Robert C. Wilson"
+    ],
+    "year": 2015,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2978-14.2015",
+    "citation_count": 409,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2080834410",
+    "title": "Speed/Accuracy Trade-Off between the Habitual and the Goal-Directed Processes",
+    "authors": [
+      "Mehdi Keramati",
+      "Amir Dezfouli",
+      "Payam Piray"
+    ],
+    "year": 2011,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1002055",
+    "citation_count": 374,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2148412534",
+    "title": "A Survey of Model Evaluation Approaches With a Tutorial on Hierarchical Bayesian Methods",
+    "authors": [
+      "Richard M. Shiffrin",
+      "Michael Lee",
+      "Woojae Kim",
+      "Eric\u2010Jan Wagenmakers"
+    ],
+    "year": 2008,
+    "journal": "Cognitive Science",
+    "doi_or_url": "https://doi.org/10.1080/03640210802414826",
+    "citation_count": 374,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2169323873",
+    "title": "Model-based and model-free Pavlovian reward learning: Revaluation, revision, and revelation",
+    "authors": [
+      "Peter Dayan",
+      "Kent Berridge"
+    ],
+    "year": 2014,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-014-0277-8",
+    "citation_count": 372,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2783564726",
+    "title": "Psychiatric Symptom Dimensions Are Associated With Dissociable Shifts in Metacognition but Not Task Performance",
+    "authors": [
+      "Marion Rouault",
+      "Tricia X. F. Seow",
+      "Claire M. Gillan",
+      "Stephen M. Fleming"
+    ],
+    "year": 2018,
+    "journal": "Biological Psychiatry",
+    "doi_or_url": "https://doi.org/10.1016/j.biopsych.2017.12.017",
+    "citation_count": 363,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2950347959",
+    "title": "Predictive representations can link model-based reinforcement learning to model-free mechanisms",
+    "authors": [
+      "Evan M. Russek",
+      "Ida Momennejad",
+      "Matthew Botvinick",
+      "Samuel J. Gershman",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2017,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1005768",
+    "citation_count": 352,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2002907081",
+    "title": "Emotional Valence and the Free-Energy Principle",
+    "authors": [
+      "Mateus Joffily",
+      "Giorgio Coricelli"
+    ],
+    "year": 2013,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1003094",
+    "citation_count": 342,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2107411295",
+    "title": "A computational framework for the study of confidence in humans and animals",
+    "authors": [
+      "\u00c1d\u00e1m Kepecs",
+      "Zachary F. Mainen"
+    ],
+    "year": 2012,
+    "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "doi_or_url": "https://doi.org/10.1098/rstb.2012.0037",
+    "citation_count": 335,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2280725856",
+    "title": "Training Excitatory-Inhibitory Recurrent Neural Networks for Cognitive Tasks: A Simple and Flexible Framework",
+    "authors": [
+      "Hui Song",
+      "Guangyu Robert Yang",
+      "Xiao\u2010Jing Wang"
+    ],
+    "year": 2016,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1004792",
+    "citation_count": 330,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2561424158",
+    "title": "The drift diffusion model as the choice rule in reinforcement learning",
+    "authors": [
+      "Mads L. Pedersen",
+      "Michael J. Frank",
+      "Guido Biele"
+    ],
+    "year": 2016,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-016-1199-y",
+    "citation_count": 327,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1951245330",
+    "title": "Computational Psychiatry: towards a mathematically informed understanding of mental illness",
+    "authors": [
+      "Rick A. Adams",
+      "Quentin J. M. Huys",
+      "Jonathan P. Roiser"
+    ],
+    "year": 2015,
+    "journal": "Journal of Neurology Neurosurgery & Psychiatry",
+    "doi_or_url": "https://doi.org/10.1136/jnnp-2015-310737",
+    "citation_count": 311,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2007828825",
+    "title": "Model-based learning protects against forming habits",
+    "authors": [
+      "Claire M. Gillan",
+      "A. Ross Otto",
+      "Elizabeth A. Phelps",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2015,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-015-0347-6",
+    "citation_count": 310,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2044924321",
+    "title": "Validation of Decision-Making Models and Analysis of Decision Variables in the Rat Basal Ganglia",
+    "authors": [
+      "Makoto Ito",
+      "Kenji Doya"
+    ],
+    "year": 2009,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.6157-08.2009",
+    "citation_count": 309,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2097552217",
+    "title": "A Neural Computational Model of Incentive Salience",
+    "authors": [
+      "Jun Zhang",
+      "Kent Berridge",
+      "Amy J. Tindell",
+      "Kyle S. Smith",
+      "J. Wayne Aldridge"
+    ],
+    "year": 2009,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1000437",
+    "citation_count": 308,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2003189763",
+    "title": "Covert expectation-of-reward in rat ventral striatum at decision points",
+    "authors": [
+      "Matthijs A. A. van der Meer"
+    ],
+    "year": 2009,
+    "journal": "Frontiers in Integrative Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/neuro.07.001.2009",
+    "citation_count": 298,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2077018932",
+    "title": "Learning the opportunity cost of time in a patch-foraging task",
+    "authors": [
+      "Sara M. Constantino",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2015,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/s13415-015-0350-y",
+    "citation_count": 262,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2731341786",
+    "title": "Reminders of past choices bias decisions for reward in humans",
+    "authors": [
+      "Aaron M. Bornstein",
+      "Mel Win Khaw",
+      "Daphna Shohamy",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2017,
+    "journal": "Nature Communications",
+    "doi_or_url": "https://doi.org/10.1038/ncomms15958",
+    "citation_count": 256,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1989637315",
+    "title": "The Flexible Approach Hypothesis: Unification of Effort and Cue-Responding Hypotheses for the Role of Nucleus Accumbens Dopamine in the Activation of Reward-Seeking Behavior",
+    "authors": [
+      "Saleem M. Nicola"
+    ],
+    "year": 2010,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3958-10.2010",
+    "citation_count": 253,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2906340543",
+    "title": "Internal Models in Biological Control",
+    "authors": [
+      "Daniel McNamee",
+      "Daniel M. Wolpert"
+    ],
+    "year": 2019,
+    "journal": "Annual Review of Control Robotics and Autonomous Systems",
+    "doi_or_url": "https://doi.org/10.1146/annurev-control-060117-105206",
+    "citation_count": 248,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1917038869",
+    "title": "Theta Phase Precession in Rat Ventral Striatum Links Place and Reward Information",
+    "authors": [
+      "Matthijs A. A. van der Meer",
+      "A. David Redish"
+    ],
+    "year": 2011,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.4869-10.2011",
+    "citation_count": 246,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2510619540",
+    "title": "When Does Model-Based Control Pay Off?",
+    "authors": [
+      "Wouter Kool",
+      "Fiery Cushman",
+      "Samuel J. Gershman"
+    ],
+    "year": 2016,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1005090",
+    "citation_count": 244,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2170650046",
+    "title": "Actions, Action Sequences and Habits: Evidence That Goal-Directed and Habitual Action Control Are Hierarchically Organized",
+    "authors": [
+      "Amir Dezfouli",
+      "Bernard W. Balleine"
+    ],
+    "year": 2013,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1003364",
+    "citation_count": 239,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2094348922",
+    "title": "Glutamatergic Model Psychoses: Prediction Error, Learning, and Inference",
+    "authors": [
+      "Philip R. Corlett",
+      "G.D. Honey",
+      "John H. Krystal",
+      "Paul C. Fletcher"
+    ],
+    "year": 2010,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/npp.2010.163",
+    "citation_count": 237,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2785310965",
+    "title": "Shifting the balance between goals and habits: Five failures in experimental habit induction.",
+    "authors": [
+      "Sanne de Wit",
+      "Merel Kindt",
+      "Sarah L. Knot",
+      "Aukje Verhoeven",
+      "Trevor W. Robbins",
+      "J\u00falia Gasull-Cam\u00f3s",
+      "M. Blair Evans",
+      "Hira Mirza",
+      "Claire M. Gillan"
+    ],
+    "year": 2018,
+    "journal": "Journal of Experimental Psychology General",
+    "doi_or_url": "https://doi.org/10.1037/xge0000402",
+    "citation_count": 236,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2535161073",
+    "title": "Adaptive integration of habits into depth-limited planning defines a habitual-goal\u2013directed spectrum",
+    "authors": [
+      "Mehdi Keramati",
+      "Peter Smittenaar",
+      "Raymond J. Dolan",
+      "Peter Dayan"
+    ],
+    "year": 2016,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi_or_url": "https://doi.org/10.1073/pnas.1609094113",
+    "citation_count": 234,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2616909309",
+    "title": "A Primer on Foraging and the Explore/Exploit Trade-Off for Psychiatry Research",
+    "authors": [
+      "Merideth A. Addicott",
+      "John Pearson",
+      "Maggie M. Sweitzer",
+      "David L. Barack",
+      "Michael L. Platt"
+    ],
+    "year": 2017,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/npp.2017.108",
+    "citation_count": 234,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2156405776",
+    "title": "Controlling uncertainty: A review of human behavior in complex dynamic environments.",
+    "authors": [
+      "Magda Osman"
+    ],
+    "year": 2010,
+    "journal": "Psychological Bulletin",
+    "doi_or_url": "https://doi.org/10.1037/a0017815",
+    "citation_count": 232,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2128918015",
+    "title": "The Dopaminergic Midbrain Encodes the Expected Certainty about Desired Outcomes",
+    "authors": [
+      "Philipp Schwartenbeck",
+      "Thomas H. B. FitzGerald",
+      "Christoph Mathys",
+      "Raymond J. Dolan",
+      "Karl Friston"
+    ],
+    "year": 2014,
+    "journal": "Cerebral Cortex",
+    "doi_or_url": "https://doi.org/10.1093/cercor/bhu159",
+    "citation_count": 232,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4386820332",
+    "title": "Metacognition and Confidence: A Review and Synthesis",
+    "authors": [
+      "Stephen M. Fleming"
+    ],
+    "year": 2023,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-022423-032425",
+    "citation_count": 232,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2164531443",
+    "title": "Depression: A Decision-Theoretic Analysis",
+    "authors": [
+      "Quentin J. M. Huys",
+      "Nathaniel D. Daw",
+      "Peter Dayan"
+    ],
+    "year": 2015,
+    "journal": "Annual Review of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1146/annurev-neuro-071714-033928",
+    "citation_count": 231,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2930108284",
+    "title": "A reinforcement learning diffusion decision model for value-based decisions",
+    "authors": [
+      "Laura Fontanesi",
+      "Sebastian Gluth",
+      "Mikhail S. Spektor",
+      "J\u00f6rg Rieskamp"
+    ],
+    "year": 2019,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/s13423-018-1554-2",
+    "citation_count": 222,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2781668895",
+    "title": "Planning and navigation as active inference",
+    "authors": [
+      "Raphael Kaplan",
+      "Karl Friston"
+    ],
+    "year": 2018,
+    "journal": "Biological Cybernetics",
+    "doi_or_url": "https://doi.org/10.1007/s00422-018-0753-2",
+    "citation_count": 215,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2009513819",
+    "title": "A Unified Mathematical Framework for Coding Time, Space, and Sequences in the Hippocampal Region",
+    "authors": [
+      "Marc W. Howard",
+      "Christopher J. MacDonald",
+      "Zoran Tiganj",
+      "Karthik H. Shankar",
+      "Qian Du",
+      "Michael E. Hasselmo",
+      "Howard Eichenbaum"
+    ],
+    "year": 2014,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.5808-12.2014",
+    "citation_count": 215,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2045833919",
+    "title": "Decision Making Under Uncertainty: A Neural Model Based on Partially Observable Markov Decision Processes",
+    "authors": [
+      "Rajesh P. N. Rao"
+    ],
+    "year": 2010,
+    "journal": "Frontiers in Computational Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fncom.2010.00146",
+    "citation_count": 210,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4284697944",
+    "title": "On what motivates us: a detailed review of intrinsic<i>v.</i>extrinsic motivation",
+    "authors": [
+      "Laurel Morris",
+      "Mora M. Grehl",
+      "Sarah Rutter",
+      "Marishka Mehta",
+      "Margaret L. Westwater"
+    ],
+    "year": 2022,
+    "journal": "Psychological Medicine",
+    "doi_or_url": "https://doi.org/10.1017/s0033291722001611",
+    "citation_count": 209,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2190716946",
+    "title": "Fronto-striatal organization: Defining functional and microstructural substrates of behavioural flexibility",
+    "authors": [
+      "Laurel Morris",
+      "Prantik Kundu",
+      "Nicholas G. Dowell",
+      "Daisy J. Mechelmans",
+      "Pauline Favre",
+      "Michael A. Irvine",
+      "Trevor W. Robbins",
+      "Nathaniel D. Daw",
+      "Edward T. Bullmore",
+      "Neil A. Harrison",
+      "Valerie Voon"
+    ],
+    "year": 2015,
+    "journal": "Cortex",
+    "doi_or_url": "https://doi.org/10.1016/j.cortex.2015.11.004",
+    "citation_count": 204,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2135929897",
+    "title": "Model-Based and Model-Free Decisions in Alcohol Dependence",
+    "authors": [
+      "Miriam Sebold",
+      "Lorenz Deserno",
+      "Stephan Nebe",
+      "Daniel J. Schad",
+      "Maria Garbusow",
+      "Claudia H\u00e4gele",
+      "J\u00fcrgen Keller",
+      "Elisabeth J\u00fcnger",
+      "Norbert Kathmann",
+      "Michael N. Smolka",
+      "Michael A. Rapp",
+      "Florian Schlagenhauf"
+    ],
+    "year": 2014,
+    "journal": "Neuropsychobiology",
+    "doi_or_url": "https://doi.org/10.1159/000362840",
+    "citation_count": 196,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2037174944",
+    "title": "Neural Correlates of Forward Planning in a Spatial Decision Task in Humans",
+    "authors": [
+      "Dylan Alexander Simon",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2011,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.4647-10.2011",
+    "citation_count": 190,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3097105308",
+    "title": "The Anterior Cingulate Cortex Predicts Future States to Mediate Model-Based Action Selection",
+    "authors": [
+      "Thomas Akam",
+      "Ines Rodrigues-Vaz",
+      "Ivo M. Marcelo",
+      "Xiangyu Zhang",
+      "Michael Pereira",
+      "Rodrigo F. Oliveira",
+      "Peter Dayan",
+      "Rui M. Costa"
+    ],
+    "year": 2020,
+    "journal": "Neuron",
+    "doi_or_url": "https://doi.org/10.1016/j.neuron.2020.10.013",
+    "citation_count": 188,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2901276374",
+    "title": "Rethinking dopamine as generalized prediction error",
+    "authors": [
+      "Matthew Gardner",
+      "Geoffrey Schoenbaum",
+      "Samuel J. Gershman"
+    ],
+    "year": 2018,
+    "journal": "Proceedings of the Royal Society B Biological Sciences",
+    "doi_or_url": "https://doi.org/10.1098/rspb.2018.1645",
+    "citation_count": 187,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2400340781",
+    "title": "Reward Processing, Neuroeconomics, and Psychopathology",
+    "authors": [
+      "David H. Zald",
+      "Michael T. Treadway"
+    ],
+    "year": 2017,
+    "journal": "Annual Review of Clinical Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-clinpsy-032816-044957",
+    "citation_count": 187,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1981410850",
+    "title": "Theories and computational models of affordance and mirror systems: An integrative review",
+    "authors": [
+      "Serge Thill",
+      "Daniele Caligiore",
+      "Anna M. Borghi",
+      "Tom Ziemke",
+      "Gianluca Baldassarre"
+    ],
+    "year": 2013,
+    "journal": "Neuroscience & Biobehavioral Reviews",
+    "doi_or_url": "https://doi.org/10.1016/j.neubiorev.2013.01.012",
+    "citation_count": 187,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3039418887",
+    "title": "Advances in the computational understanding of mental illness",
+    "authors": [
+      "Quentin J. M. Huys",
+      "Michael Browning",
+      "Martin P. Paulus",
+      "Michael J. Frank"
+    ],
+    "year": 2020,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/s41386-020-0746-4",
+    "citation_count": 186,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3130507978",
+    "title": "A computational reward learning account of social media engagement",
+    "authors": [
+      "Bj\u00f6rn Lindstr\u00f6m",
+      "Martin Bellander",
+      "David Schultner",
+      "Allen Chang",
+      "Philippe N. Tobler",
+      "David M. Amodio"
+    ],
+    "year": 2021,
+    "journal": "Nature Communications",
+    "doi_or_url": "https://doi.org/10.1038/s41467-020-19607-x",
+    "citation_count": 184,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2070685206",
+    "title": "Building Bridges between Perceptual and Economic Decision-Making: Neural and Computational Mechanisms",
+    "authors": [
+      "Christopher Summerfield",
+      "Konstantinos Tsetsos"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnins.2012.00070",
+    "citation_count": 182,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2756509241",
+    "title": "Mapping Compulsivity in the DSM-5 Obsessive Compulsive and Related Disorders: Cognitive Domains, Neural Circuitry, and Treatment",
+    "authors": [
+      "Naomi Fineberg",
+      "Annemieke M. Apergis-Schoute",
+      "Matilde M. Vaghi",
+      "Paula Banca",
+      "Claire M. Gillan",
+      "Valerie Voon",
+      "Samuel R. Chamberlain",
+      "Eduardo Cinosi",
+      "Jemma Reid",
+      "Sonia Shahper",
+      "Edward T. Bullmore",
+      "Barbara J. Sahakian"
+    ],
+    "year": 2017,
+    "journal": "The International Journal of Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1093/ijnp/pyx088",
+    "citation_count": 182,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2914262018",
+    "title": "Improving the reliability of model-based decision-making estimates in the two-stage decision task with reaction-times and drift-diffusion modeling",
+    "authors": [
+      "Nitzan Shahar",
+      "Tobias U. Hauser",
+      "Michael Moutoussis",
+      "Rani Moran",
+      "Mehdi Keramati",
+      "Raymond J. Dolan"
+    ],
+    "year": 2019,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1006803",
+    "citation_count": 179,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3040440659",
+    "title": "Using reinforcement learning models in social neuroscience: frameworks, pitfalls and suggestions of best practices",
+    "authors": [
+      "Lei Zhang",
+      "Lukas Lengersdorff",
+      "Nace Miku\u0161",
+      "Jan Gl\u00e4scher",
+      "Claus Lamm"
+    ],
+    "year": 2020,
+    "journal": "Social Cognitive and Affective Neuroscience",
+    "doi_or_url": "https://doi.org/10.1093/scan/nsaa089",
+    "citation_count": 174,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2128349062",
+    "title": "The Mixed Instrumental Controller: Using Value of Information to Combine Habitual Choice and Mental Simulation",
+    "authors": [
+      "Giovanni Pezzulo",
+      "Francesco Rigoli",
+      "Fabian Chersi"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2013.00092",
+    "citation_count": 173,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1968824862",
+    "title": "Ventromedial Prefrontal and Anterior Cingulate Cortex Adopt Choice and Default Reference Frames during Sequential Multi-Alternative Choice",
+    "authors": [
+      "Erie D. Boorman",
+      "Matthew F. S. Rushworth",
+      "Timothy E.J. Behrens"
+    ],
+    "year": 2013,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3022-12.2013",
+    "citation_count": 173,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2133105703",
+    "title": "Model-based hierarchical reinforcement learning and human action control",
+    "authors": [
+      "Matthew Botvinick",
+      "Ari Weinstein"
+    ],
+    "year": 2014,
+    "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "doi_or_url": "https://doi.org/10.1098/rstb.2013.0480",
+    "citation_count": 173,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2328078142",
+    "title": "Building machines that learn and think like people",
+    "authors": [
+      "Brenden M. Lake",
+      "Tomer Ullman",
+      "Joshua B. Tenenbaum",
+      "Samuel J. Gershman"
+    ],
+    "year": 2016,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x16001837",
+    "citation_count": 170,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2161843346",
+    "title": "Decreasing Ventromedial Prefrontal Cortex Activity During Sequential Risk-Taking: An fMRI Investigation of the Balloon Analog Risk Task",
+    "authors": [
+      "Tom Sch\u00f6nberg",
+      "Craig R. Fox",
+      "Jeanette A. Mumford",
+      "Eliza Congdon",
+      "Christopher Trepel",
+      "Russell A. Poldrack"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnins.2012.00080",
+    "citation_count": 169,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2037986568",
+    "title": "Inferring Relevance in a Changing World",
+    "authors": [
+      "Robert C. Wilson",
+      "Yael Niv"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2011.00189",
+    "citation_count": 169,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2044792210",
+    "title": "Perceptual decision making: drift-diffusion model is equivalent to a Bayesian model",
+    "authors": [
+      "Sebastian Bitzer",
+      "Hame Park",
+      "Felix Blankenburg",
+      "Stefan J. Kiebel"
+    ],
+    "year": 2014,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2014.00102",
+    "citation_count": 168,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2049856429",
+    "title": "Signals in Human Striatum Are Appropriate for Policy Update Rather than Value Prediction",
+    "authors": [
+      "Jian Li",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2011,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.6316-10.2011",
+    "citation_count": 167,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3211391129",
+    "title": "A model for learning based on the joint estimation of stochasticity and volatility",
+    "authors": [
+      "Payam Piray",
+      "Nathaniel D. Daw"
+    ],
+    "year": 2021,
+    "journal": "Nature Communications",
+    "doi_or_url": "https://doi.org/10.1038/s41467-021-26731-9",
+    "citation_count": 167,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2487663754",
+    "title": "Predictive decision making driven by multiple time-linked reward representations in the anterior cingulate cortex",
+    "authors": [
+      "Marco K. Wittmann",
+      "Nils Kolling",
+      "Rei Akaishi",
+      "Bolton K. H. Chau",
+      "Joshua W. Brown",
+      "Natalie Nelissen",
+      "Matthew F. S. Rushworth"
+    ],
+    "year": 2016,
+    "journal": "Nature Communications",
+    "doi_or_url": "https://doi.org/10.1038/ncomms12327",
+    "citation_count": 164,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2951968427",
+    "title": "Simple Plans or Sophisticated Habits? State, Transition and Learning Interactions in the Two-Step Task",
+    "authors": [
+      "Thomas Akam",
+      "Rui M. Costa",
+      "Peter Dayan"
+    ],
+    "year": 2015,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1004648",
+    "citation_count": 161,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2597822319",
+    "title": "Working Memory Load Strengthens Reward Prediction Errors",
+    "authors": [
+      "Anne Collins",
+      "Brittany Ciullo",
+      "Michael J. Frank",
+      "David Badre"
+    ],
+    "year": 2017,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2700-16.2017",
+    "citation_count": 158,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2088899812",
+    "title": "Low and high gamma oscillations in rat ventral striatum have distinct relationships to behavior, reward, and spiking activity on a learned spatial decision task",
+    "authors": [
+      "Matthijs A. A. van der Meer"
+    ],
+    "year": 2009,
+    "journal": "Frontiers in Integrative Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/neuro.07.009.2009",
+    "citation_count": 157,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3139525428",
+    "title": "The Versatile Wayfinder: Prefrontal Contributions to Spatial Navigation",
+    "authors": [
+      "Eva Zita Patai",
+      "Hugo J. Spiers"
+    ],
+    "year": 2021,
+    "journal": "Trends in Cognitive Sciences",
+    "doi_or_url": "https://doi.org/10.1016/j.tics.2021.02.010",
+    "citation_count": 155,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2164165597",
+    "title": "Effects of Direct Social Experience on Trust Decisions and Neural Reward Circuitry",
+    "authors": [
+      "Dominic S. Fareri",
+      "Luke J. Chang",
+      "Mauricio R. Delgado"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnins.2012.00148",
+    "citation_count": 151,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2522500382",
+    "title": "Formalizing Neurath\u2019s ship: Approximate algorithms for online causal learning.",
+    "authors": [
+      "Neil R Bramley",
+      "Peter Dayan",
+      "Thomas L. Griffiths",
+      "David A. Lagnado"
+    ],
+    "year": 2017,
+    "journal": "Psychological Review",
+    "doi_or_url": "https://doi.org/10.1037/rev0000061",
+    "citation_count": 151,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2953321017",
+    "title": "Locus Coeruleus tracking of prediction errors optimises cognitive flexibility: An Active Inference model",
+    "authors": [
+      "Anna C. Sales",
+      "Karl Friston",
+      "Matthew W. Jones",
+      "Anthony E. Pickering",
+      "Rosalyn Moran"
+    ],
+    "year": 2019,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1006267",
+    "citation_count": 151,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2222166274",
+    "title": "Dopamine selectively remediates \u2018model-based\u2019 reward learning: a computational approach",
+    "authors": [
+      "Madeleine Sharp",
+      "Karin Foerde",
+      "Nathaniel D. Daw",
+      "Daphna Shohamy"
+    ],
+    "year": 2015,
+    "journal": "Brain",
+    "doi_or_url": "https://doi.org/10.1093/brain/awv347",
+    "citation_count": 150,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2801995417",
+    "title": "Rational metareasoning and the plasticity of cognitive control",
+    "authors": [
+      "Falk Lieder",
+      "Amitai Shenhav",
+      "Sebastian Musslick",
+      "Thomas L. Griffiths"
+    ],
+    "year": 2018,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1006043",
+    "citation_count": 149,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1993550156",
+    "title": "A Role for Dopamine in Temporal Decision Making and Reward Maximization in Parkinsonism",
+    "authors": [
+      "Ahmed A. Moustafa",
+      "Michael X Cohen",
+      "Scott J. Sherman",
+      "Michael J. Frank"
+    ],
+    "year": 2008,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3116-08.2008",
+    "citation_count": 146,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1971715144",
+    "title": "Free Energy, Value, and Attractors",
+    "authors": [
+      "Karl Friston",
+      "Ping Ao"
+    ],
+    "year": 2011,
+    "journal": "Computational and Mathematical Methods in Medicine",
+    "doi_or_url": "https://doi.org/10.1155/2012/937860",
+    "citation_count": 144,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1977835340",
+    "title": "Single-Neuron Mechanisms Underlying Cost-Benefit Analysis in Frontal Cortex",
+    "authors": [
+      "Takayuki Hosokawa",
+      "Steven W. Kennerley",
+      "Jennifer Sloan",
+      "Joni D. Wallis"
+    ],
+    "year": 2013,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2221-13.2013",
+    "citation_count": 142,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3192769286",
+    "title": "Reinforcement-learning in fronto-striatal circuits",
+    "authors": [
+      "Bruno B. Averbeck",
+      "John P. O\u2019Doherty"
+    ],
+    "year": 2021,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/s41386-021-01108-0",
+    "citation_count": 141,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2613492864",
+    "title": "Catecholaminergic challenge uncovers distinct Pavlovian and instrumental mechanisms of motivated (in)action",
+    "authors": [
+      "Jennifer C. Swart",
+      "Monja I. Frob\u00f6se",
+      "Jennifer Cook",
+      "Dirk E. M. Geurts",
+      "Michael J. Frank",
+      "Roshan Cools",
+      "Hanneke E.M. den Ouden"
+    ],
+    "year": 2017,
+    "journal": "eLife",
+    "doi_or_url": "https://doi.org/10.7554/elife.22169",
+    "citation_count": 140,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2100870913",
+    "title": "The problem with value",
+    "authors": [
+      "John P. O\u2019Doherty"
+    ],
+    "year": 2014,
+    "journal": "Neuroscience & Biobehavioral Reviews",
+    "doi_or_url": "https://doi.org/10.1016/j.neubiorev.2014.03.027",
+    "citation_count": 139,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3176111990",
+    "title": "Machine Learning-based Orchestration of Containers: A Taxonomy and Future Directions",
+    "authors": [
+      "Zhiheng Zhong",
+      "Minxian Xu",
+      "Maria A. Rodriguez",
+      "Chengzhong Xu",
+      "Rajkumar Buyya"
+    ],
+    "year": 2022,
+    "journal": "ACM Computing Surveys",
+    "doi_or_url": "https://doi.org/10.1145/3510415",
+    "citation_count": 135,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2569336950",
+    "title": "Social Learning and Culture in Child and Chimpanzee",
+    "authors": [
+      "Andrew Whiten"
+    ],
+    "year": 2017,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-010416-044108",
+    "citation_count": 135,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1981686173",
+    "title": "Reputational Priors Magnify Striatal Responses to Violations of Trust",
+    "authors": [
+      "Elsa Fouragnan",
+      "Gabriele Chierchia",
+      "Susanne Greiner",
+      "R\u00e9mi Neveu",
+      "Paolo Avesani",
+      "Giorgio Coricelli"
+    ],
+    "year": 2013,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3086-12.2013",
+    "citation_count": 134,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3121633381",
+    "title": "Neural Evidence of Regret and Its Implications for Investor Behavior",
+    "authors": [
+      "Cary Frydman",
+      "Colin F. Camerer"
+    ],
+    "year": 2016,
+    "journal": "Review of Financial Studies",
+    "doi_or_url": "https://doi.org/10.1093/rfs/hhw010",
+    "citation_count": 134,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2517739461",
+    "title": "Counteracting learned non-use in chronic stroke patients with reinforcement-induced movement therapy",
+    "authors": [
+      "Bel\u00e9n Rubio Ballester",
+      "Martina Maier",
+      "Rosa Mar\u00eda San Segundo Mozo",
+      "Victoria Castaneda",
+      "Armin Duff",
+      "Paul F. M. J. Verschure"
+    ],
+    "year": 2016,
+    "journal": "Journal of NeuroEngineering and Rehabilitation",
+    "doi_or_url": "https://doi.org/10.1186/s12984-016-0178-x",
+    "citation_count": 130,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3201756623",
+    "title": "Computational Psychiatry Needs Time and Context",
+    "authors": [
+      "Peter Hitchcock",
+      "Eiko I. Fried",
+      "Michael J. Frank"
+    ],
+    "year": 2021,
+    "journal": "Annual Review of Psychology",
+    "doi_or_url": "https://doi.org/10.1146/annurev-psych-021621-124910",
+    "citation_count": 128,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2093015950",
+    "title": "A Model of Reward- and Effort-Based Optimal Decision Making and Motor Control",
+    "authors": [
+      "Lionel Rigoux",
+      "Emmanuel Guigon"
+    ],
+    "year": 2012,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1002716",
+    "citation_count": 127,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1990231801",
+    "title": "A Mixture of Delta-Rules Approximation to Bayesian Inference in Change-Point Problems",
+    "authors": [
+      "Robert C. Wilson",
+      "Matthew R. Nassar",
+      "Joshua I. Gold"
+    ],
+    "year": 2013,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1003150",
+    "citation_count": 127,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2051044828",
+    "title": "Distinct Neural Representation in the Dorsolateral, Dorsomedial, and Ventral Parts of the Striatum during Fixed- and Free-Choice Tasks",
+    "authors": [
+      "Makoto Ito",
+      "Kenji Doya"
+    ],
+    "year": 2015,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1962-14.2015",
+    "citation_count": 126,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2419503723",
+    "title": "Variability in Dopamine Genes Dissociates Model-Based and Model-Free Reinforcement Learning",
+    "authors": [
+      "Bradley B. Doll",
+      "Kevin G. Bath",
+      "Nathaniel D. Daw",
+      "Michael J. Frank"
+    ],
+    "year": 2016,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1901-15.2016",
+    "citation_count": 120,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2136439930",
+    "title": "Habitual versus Goal-directed Action Control in Parkinson Disease",
+    "authors": [
+      "Sanne de Wit",
+      "Roger A. Barker",
+      "Anthony Dickinson",
+      "Roshan Cools"
+    ],
+    "year": 2010,
+    "journal": "Journal of Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1162/jocn.2010.21514",
+    "citation_count": 119,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2735882816",
+    "title": "Visual Decision-Making in an Uncertain and Dynamic World",
+    "authors": [
+      "Joshua I. Gold",
+      "Alan A. Stocker"
+    ],
+    "year": 2017,
+    "journal": "Annual Review of Vision Science",
+    "doi_or_url": "https://doi.org/10.1146/annurev-vision-111815-114511",
+    "citation_count": 118,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4235391064",
+    "title": "Reinforcement learning: Computational theory and biological mechanisms",
+    "authors": [
+      "Kenji Doya"
+    ],
+    "year": 2007,
+    "journal": "HFSP journal",
+    "doi_or_url": "https://doi.org/10.2976/1.2732246/10.2976/1",
+    "citation_count": 117,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2008094377",
+    "title": "Statistical Computations Underlying the Dynamics of Memory Updating",
+    "authors": [
+      "Samuel J. Gershman",
+      "Angela Radulescu",
+      "Kenneth A. Norman",
+      "Yael Niv"
+    ],
+    "year": 2014,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1003939",
+    "citation_count": 116,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2945185909",
+    "title": "Decision-Making From the Animal Perspective: Bridging Ecology and Subjective Cognition",
+    "authors": [
+      "Sergey Budaev",
+      "Christian J\u00f8rgensen",
+      "Marc Mangel",
+      "Sigrunn Eliassen",
+      "Jarl Giske"
+    ],
+    "year": 2019,
+    "journal": "Frontiers in Ecology and Evolution",
+    "doi_or_url": "https://doi.org/10.3389/fevo.2019.00164",
+    "citation_count": 115,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4200300030",
+    "title": "The evolution of brain architectures for predictive coding and active inference",
+    "authors": [
+      "Giovanni Pezzulo",
+      "Thomas Parr",
+      "Karl Friston"
+    ],
+    "year": 2021,
+    "journal": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "doi_or_url": "https://doi.org/10.1098/rstb.2020.0531",
+    "citation_count": 112,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1981273464",
+    "title": "Anterior Prefrontal Cortex Contributes to Action Selection through Tracking of Recent Reward Trends",
+    "authors": [
+      "Christopher K. Kovach",
+      "Nathaniel D. Daw",
+      "David Rudrauf",
+      "Daniel Tranel",
+      "John P. O\u2019Doherty",
+      "Ralph Adolphs"
+    ],
+    "year": 2012,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.5468-11.2012",
+    "citation_count": 110,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2073869576",
+    "title": "Theory of Choice in Bandit, Information Sampling and Foraging Tasks",
+    "authors": [
+      "Bruno B. Averbeck"
+    ],
+    "year": 2015,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1004164",
+    "citation_count": 110,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4297859606",
+    "title": "Striatal dopamine explains novelty-induced behavioral dynamics and individual variability in threat prediction",
+    "authors": [
+      "Korleki Akiti",
+      "Iku Tsutsui\u2010Kimura",
+      "Yu Xie",
+      "Alexander Mathis",
+      "Jeffrey E. Markowitz",
+      "Rockwell Anyoha",
+      "Sandeep Robert Datta",
+      "Mackenzie Weygandt Mathis",
+      "Naoshige Uchida",
+      "Mitsuko Watabe\u2010Uchida"
+    ],
+    "year": 2022,
+    "journal": "Neuron",
+    "doi_or_url": "https://doi.org/10.1016/j.neuron.2022.08.022",
+    "citation_count": 109,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1796149648",
+    "title": "Cortical Coupling Reflects Bayesian Belief Updating in the Deployment of Spatial Attention",
+    "authors": [
+      "Simone Vossel",
+      "Christoph Mathys",
+      "Klaas \u0395. Stephan",
+      "Karl Friston"
+    ],
+    "year": 2015,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1382-15.2015",
+    "citation_count": 108,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2044320213",
+    "title": "Novelty and Inductive Generalization in Human Reinforcement Learning",
+    "authors": [
+      "Samuel J. Gershman",
+      "Yael Niv"
+    ],
+    "year": 2015,
+    "journal": "Topics in Cognitive Science",
+    "doi_or_url": "https://doi.org/10.1111/tops.12138",
+    "citation_count": 107,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2435770882",
+    "title": "Impaired Flexible Reward-Based Decision-Making in Binge Eating Disorder: Evidence from Computational Modeling and Functional Neuroimaging",
+    "authors": [
+      "Andrea Reiter",
+      "Hans\u2010Jochen Heinze",
+      "Florian Schlagenhauf",
+      "Lorenz Deserno"
+    ],
+    "year": 2016,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/npp.2016.95",
+    "citation_count": 107,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2020369824",
+    "title": "The Road Not Taken: Neural Correlates of Decision Making in Orbitofrontal Cortex",
+    "authors": [
+      "Adam P. Steiner",
+      "A. David Redish"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnins.2012.00131",
+    "citation_count": 104,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

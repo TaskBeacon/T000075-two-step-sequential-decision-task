@@ -1,0 +1,88 @@
+task_id: T000075-two-step-sequential-decision-task
+generated_at: '2026-07-26T15:51:54Z'
+selection_policy: tiered_mix_high_impact_plus_high_citation_open_access
+citation_threshold: 100
+papers:
+- id: SRC001
+  title: Model-Based Influences on Humans' Choices and Striatal Prediction Errors
+  authors:
+  - Nathaniel D. Daw
+  - Samuel J. Gershman
+  - Ben Seymour
+  - Peter Dayan
+  - Raymond J. Dolan
+  year: 2011
+  journal: Neuron
+  doi_or_url: https://doi.org/10.1016/j.neuron.2011.02.027
+  citation_count: 1948
+  is_high_impact: true
+  open_access: true
+  used_for:
+  - task_structure
+  - trial_count
+  - choice_deadline
+  - transition_matrix
+  - reward_random_walk
+  - training
+  - stimulus_layout
+  - stay_analysis
+  parameter_bindings:
+    task.practice_trials: 50
+    task.scored_blocks: 3
+    task.trials_per_scored_block: 67
+    task.common_transition_probability: 0.7
+    task.reward_random_walk_sd: 0.025
+    task.reward_probability_lower: 0.25
+    task.reward_probability_upper: 0.75
+    timing.stage1_choice_window: 2.0
+  notes: 'Primary protocol. Open full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3077926/'
+- id: SRC002
+  title: Simple Plans or Sophisticated Habits? State, Transition and Learning Interactions
+    in the Two-Step Task
+  authors:
+  - Thomas Akam
+  - Rui M. Costa
+  - Peter Dayan
+  year: 2015
+  journal: PLoS Computational Biology
+  doi_or_url: https://doi.org/10.1371/journal.pcbi.1004648
+  citation_count: 161
+  is_high_impact: false
+  open_access: true
+  used_for:
+  - original_task_definition
+  - transition_probability
+  - reward_probability_bounds
+  - reward_random_walk_sd
+  - stay_signature
+  - interpretation_caveats
+  parameter_bindings:
+    task.common_transition_probability: 0.7
+    task.rare_transition_probability: 0.3
+    task.reward_random_walk_sd: 0.025
+    task.reward_probability_lower: 0.25
+    task.reward_probability_upper: 0.75
+  notes: 'Formal description and interpretive audit of the original task. Open full
+    text: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004648'
+- id: SRC003
+  title: Characterizing a Psychiatric Symptom Dimension Related to Deficits in Goal-Directed
+    Control
+  authors:
+  - Claire M. Gillan
+  - Michal Kosinski
+  - Robert Whelan
+  - Elizabeth A. Phelps
+  - Nathaniel D. Daw
+  year: 2016
+  journal: eLife
+  doi_or_url: https://doi.org/10.7554/eLife.11305
+  citation_count: 635
+  is_high_impact: true
+  open_access: true
+  used_for:
+  - behavioral_web_adaptation
+  - goal_directed_control
+  - stay_analysis
+  - individual_differences
+  parameter_bindings: {}
+  notes: 'Large-scale online use of the two-step task. Open full text: https://elifesciences.org/articles/11305'
