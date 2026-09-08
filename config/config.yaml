@@ -134,5 +134,5 @@ triggers:
     iti: 70
     block_end: 90
     experiment_end: 99
-  driver: {type: serial_url, url: "loop://"}
+  driver: {type: mock, print_codes: true}
   policy: {strict: false}
