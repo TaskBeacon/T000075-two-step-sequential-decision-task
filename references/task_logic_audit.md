@@ -102,11 +102,11 @@
 
 - Window: 1280 x 800, light neutral background, degree units.
 - Fixation: centered black plus.
-- Choices: two 4 x 4 degree cards centered at x = -5 and x = 5.
+- Choices: two 4.2 x 4.2 degree cards centered at x = -5 and x = 5.
 - First-stage cards use gold frames; second-stage cards use the reached state's
   pink or blue frame.
-- A compact stage label appears above the cards and a state-colored line
-  beneath it; response reminders are taught in instructions and are not
+- A compact stage label appears above the cards in the corresponding color.
+  The response reminders are taught in instructions and are not
   repeated on every choice display.
 - Outcome: a centered coin or zero symbol with cumulative coin count beneath
   it.

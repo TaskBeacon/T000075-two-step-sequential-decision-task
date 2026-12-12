@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import random
+import math
 from dataclasses import dataclass
 from typing import Any
 
@@ -50,6 +51,8 @@ class TwoStepController:
         if any(not reward_lower <= value <= reward_upper for value in initial_probabilities):
             raise ValueError("initial reward probabilities must lie within bounds")
 
+        if not math.isfinite(reward_walk_sd) or reward_walk_sd < 0:
+            raise ValueError("Expected finite nonnegative reward walk SD")
         self.rng = random.Random(int(seed))
         self.mapping_swapped = bool(mapping_swapped)
         self.common_probability = float(common_probability)

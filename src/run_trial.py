@@ -78,6 +78,8 @@ def run_trial(
     keys = [left_key, right_key]
     data: dict[str, Any] = {
         "trial_id": trial_id,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
         "phase": "sequential_decision",
         "block_id": block_name,
         "block_idx": int(block_idx or 0),
@@ -91,6 +93,8 @@ def run_trial(
         "transition_type": "",
         "transition_common": None,
         "transition_draw": None,
+        "transition_trigger": None,
+        "mapping_swapped": controller.mapping_swapped,
         "stage2_key": "",
         "stage2_side": "",
         "stage2_action": "",
@@ -106,6 +110,35 @@ def run_trial(
         "previous_rewarded": None,
     }
     data.update({f"{key}_pre": value for key, value in controller.snapshot().items()})
+
+    def finish(outcome_name):
+        show_outcome(
+            win=win,
+            kb=kb,
+            settings=settings,
+            stim_bank=stim_bank,
+            trigger_runtime=trigger_runtime,
+            trial_id=trial_id,
+            block_id=block_name,
+            plan=plan,
+            data=data,
+            outcome_name=outcome_name,
+            total_reward=controller.total_reward,
+        )
+        controller.advance_reward_walk()
+        data.update({f"{key}_post": value for key, value in controller.snapshot().items()})
+        show_iti(
+            win=win,
+            kb=kb,
+            settings=settings,
+            stim_bank=stim_bank,
+            trigger_runtime=trigger_runtime,
+            trial_id=trial_id,
+            block_id=block_name,
+            plan=plan,
+            data=data,
+        )
+        return data
 
     fixation_duration = float(settings.fixation_duration)
     fixation = StimUnit("fixation", win, kb, runtime=trigger_runtime).add_stim(
@@ -162,33 +195,7 @@ def run_trial(
     stage1_key = stage1.get_state("response", None)
     if stage1_key not in keys:
         data.update(stage1_timeout=True, outcome="stage1_timeout")
-        show_outcome(
-            win=win,
-            kb=kb,
-            settings=settings,
-            stim_bank=stim_bank,
-            trigger_runtime=trigger_runtime,
-            trial_id=trial_id,
-            block_id=block_name,
-            plan=plan,
-            data=data,
-            outcome_name="timeout",
-            total_reward=controller.total_reward,
-        )
-        controller.advance_reward_walk()
-        data.update({f"{key}_post": value for key, value in controller.snapshot().items()})
-        show_iti(
-            win=win,
-            kb=kb,
-            settings=settings,
-            stim_bank=stim_bank,
-            trigger_runtime=trigger_runtime,
-            trial_id=trial_id,
-            block_id=block_name,
-            plan=plan,
-            data=data,
-        )
-        return data
+        return finish("timeout")
 
     stage1_side = "left" if stage1_key == left_key else "right"
     stage1_action = plan.first_order[0 if stage1_side == "left" else 1]
@@ -197,15 +204,12 @@ def run_trial(
         stage1_side=stage1_side,
         stage1_action=stage1_action,
         stage1_rt=stage1.get_state("rt", None),
-        **controller.stay_context(stage1_action),
     )
 
     transition = controller.transition(stage1_action)
-    trigger_runtime.send(
-        settings.triggers.get(
-            "transition_common" if transition.common else "transition_rare"
-        )
-    )
+    code = settings.triggers["transition_common" if transition.common else "transition_rare"]
+    trigger_runtime.send(code)
+    data["transition_trigger"] = code
     data.update(
         second_state=transition.second_state,
         transition_type=transition.transition_type,
@@ -255,37 +259,12 @@ def run_trial(
     stage2_key = stage2.get_state("response", None)
     if stage2_key not in keys:
         data.update(stage2_timeout=True, outcome="stage2_timeout")
-        show_outcome(
-            win=win,
-            kb=kb,
-            settings=settings,
-            stim_bank=stim_bank,
-            trigger_runtime=trigger_runtime,
-            trial_id=trial_id,
-            block_id=block_name,
-            plan=plan,
-            data=data,
-            outcome_name="timeout",
-            total_reward=controller.total_reward,
-        )
-        controller.advance_reward_walk()
-        data.update({f"{key}_post": value for key, value in controller.snapshot().items()})
-        show_iti(
-            win=win,
-            kb=kb,
-            settings=settings,
-            stim_bank=stim_bank,
-            trigger_runtime=trigger_runtime,
-            trial_id=trial_id,
-            block_id=block_name,
-            plan=plan,
-            data=data,
-        )
-        return data
+        return finish("timeout")
 
     stage2_side = "left" if stage2_key == left_key else "right"
     stage2_action = second_order[0 if stage2_side == "left" else 1]
     reward = controller.reward(stage2_action)
+    data.update(controller.stay_context(stage1_action))
     controller.commit_completed(
         first_action=stage1_action,
         transition_type=transition.transition_type,
@@ -303,30 +282,4 @@ def run_trial(
         total_reward=reward.total_reward,
         outcome=outcome_name,
     )
-    show_outcome(
-        win=win,
-        kb=kb,
-        settings=settings,
-        stim_bank=stim_bank,
-        trigger_runtime=trigger_runtime,
-        trial_id=trial_id,
-        block_id=block_name,
-        plan=plan,
-        data=data,
-        outcome_name=outcome_name,
-        total_reward=reward.total_reward,
-    )
-    controller.advance_reward_walk()
-    data.update({f"{key}_post": value for key, value in controller.snapshot().items()})
-    show_iti(
-        win=win,
-        kb=kb,
-        settings=settings,
-        stim_bank=stim_bank,
-        trigger_runtime=trigger_runtime,
-        trial_id=trial_id,
-        block_id=block_name,
-        plan=plan,
-        data=data,
-    )
-    return data
+    return finish(outcome_name)

@@ -90,25 +90,25 @@ def make_plans(
     return plans
 
 
-def summarize(rows: list[dict[str, Any]]) -> dict[str, float]:
-    scored = [row for row in rows if not bool(row.get("is_practice"))]
+def summarize(rows: list[dict[str, Any]]) -> dict[str, float | None]:
+    scored = [row for row in rows if row.get("is_practice") is False]
 
-    def mean(field: str, items: list[dict[str, Any]]) -> float:
+    def mean(field: str, items: list[dict[str, Any]]) -> float | None:
         values = [
             float(row[field])
             for row in items
             if row.get(field) not in (None, "")
         ]
-        return sum(values) / len(values) if values else 0.0
+        return sum(values) / len(values) if values else None
 
     completed = [row for row in scored if row.get("rewarded") in (True, False)]
     transitions = [row for row in scored if row.get("transition_type") in {"common", "rare"}]
-    stay_cells: dict[str, float] = {}
+    stay_cells: dict[str, float | None] = {}
     for transition_code, transition_type in (("C", "common"), ("R", "rare")):
         for reward_code, rewarded in (("R", True), ("U", False)):
             cell_rows = [
                 row
-                for row in scored
+                for row in completed
                 if row.get("previous_transition_type") == transition_type
                 and row.get("previous_rewarded") is rewarded
                 and row.get("stay") in (True, False)
@@ -116,33 +116,34 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, float]:
             stay_cells[f"stay_{transition_code}{reward_code}"] = (
                 sum(bool(row["stay"]) for row in cell_rows) / len(cell_rows)
                 if cell_rows
-                else 0.0
+                else None
             )
 
     cr, cu = stay_cells["stay_CR"], stay_cells["stay_CU"]
     rr, ru = stay_cells["stay_RR"], stay_cells["stay_RU"]
+    full = None not in (cr, cu, rr, ru)
     return {
         "stage1_response_rate": (
             sum(not bool(row.get("stage1_timeout")) for row in scored) / len(scored)
             if scored
-            else 0.0
+            else None
         ),
-        "stage2_completion_rate": len(completed) / len(scored) if scored else 0.0,
+        "stage2_completion_rate": len(completed) / len(scored) if scored else None,
         "common_transition_rate": (
             sum(row.get("transition_type") == "common" for row in transitions)
             / len(transitions)
             if transitions
-            else 0.0
+            else None
         ),
         "reward_rate": (
             sum(bool(row.get("rewarded")) for row in completed) / len(completed)
             if completed
-            else 0.0
+            else None
         ),
         "stage1_rt": mean("stage1_rt", scored),
         "stage2_rt": mean("stage2_rt", completed),
         "total_reward": float(sum(bool(row.get("rewarded")) for row in completed)),
         **stay_cells,
-        "model_based_index": (cr - cu) - (rr - ru),
-        "model_free_index": ((cr + rr) / 2.0) - ((cu + ru) / 2.0),
+        "model_based_index": (cr - cu) - (rr - ru) if full else None,
+        "model_free_index": ((cr + rr) / 2.0) - ((cu + ru) / 2.0) if full else None,
     }

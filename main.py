@@ -37,6 +37,8 @@ DEFAULT_CONFIG_BY_MODE = {
 
 
 def _controller(settings, *, seed, mapping_swapped):
+    if abs(float(settings.common_transition_probability) + float(settings.rare_transition_probability) - 1) > 1e-9:
+        raise ValueError("Transition probabilities must sum to one")
     return TwoStepController(
         seed=seed,
         mapping_swapped=mapping_swapped,
@@ -106,13 +108,14 @@ def run(options):
 
         settings = TaskSettings.from_dict(config["task_config"])
         settings.add_subinfo(subject)
+        settings.run_mode = options.mode
         if output_dir is not None:
             settings.save_path = str(output_dir)
-        if options.mode == "qa" and output_dir is not None:
+            prefix = options.mode
             output_dir.mkdir(parents=True, exist_ok=True)
-            settings.res_file = str(output_dir / "qa_trace.csv")
-            settings.log_file = str(output_dir / "qa_psychopy.log")
-            settings.json_file = str(output_dir / "qa_settings.json")
+            settings.res_file = str(output_dir / f"{prefix}_trace.csv")
+            settings.log_file = str(output_dir / f"{prefix}_psychopy.log")
+            settings.json_file = str(output_dir / f"{prefix}_settings.json")
 
         settings.triggers = config["trigger_config"]
         triggers = (
@@ -193,12 +196,16 @@ def run(options):
                 ).wait_and_continue()
 
         results = summarize(scored_rows)
+
+        def percent(value):
+            return "N/A" if value is None else f"{value:.1%}"
+
         StimUnit("good_bye", win, kb, runtime=triggers).add_stim(
             bank.get_and_format(
                 "good_bye",
                 total_reward=int(results["total_reward"]),
-                reward_rate=f"{results['reward_rate']:.1%}",
-                common_rate=f"{results['common_transition_rate']:.1%}",
+                reward_rate=percent(results["reward_rate"]),
+                common_rate=percent(results["common_transition_rate"]),
                 stage1_response=f"{results['stage1_response_rate']:.1%}",
                 stage2_completion=f"{results['stage2_completion_rate']:.1%}",
             )

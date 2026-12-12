@@ -7,7 +7,7 @@
 | URL / Repository | https://github.com/TaskBeacon/T000075-two-step-sequential-decision-task |
 | Short Description | Classic Daw two-step reinforcement-learning task |
 | Created By | TaskBeacon |
-| Date Updated | 2026-07-26 |
+| Date Updated | 2026-12-13 |
 | PsyFlow Version | Current local runtime |
 | PsychoPy Version | Current local runtime |
 | Modality | Behavioral |
@@ -156,3 +156,7 @@ descriptive model-free index. Trial-level data retain both choices, response
 times, transition type, reward draw, reward probabilities before and after
 drift, and the previous-trial predictors required for confirmatory regression
 or computational modeling.
+
+## Audit · 2026-12-13
+
+Only completed decisions contribute to stay cells. The previous completed first-stage action carries across scored blocks and missed trials. A second-stage miss preserves the transition, with missing reward and stay. Every scheduled trial advances the four walks once. Empty cells and dependent indices remain missing. The exports include mapping_swapped, transition_trigger (50 or 51), both stage responses, subject_id and run_mode. Browser exports exclude instructions and breaks. Automated profiles contain 4 practice and 12 scored decisions.
